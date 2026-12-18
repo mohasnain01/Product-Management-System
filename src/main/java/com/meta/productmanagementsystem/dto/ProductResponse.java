@@ -1,4 +1,13 @@
 package com.meta.productmanagementsystem.dto;
 
-public class ProductResponse {
+public record ProductResponse(
+
+        Integer id,
+        String name,
+        Long price,
+        Integer quantity
+
+) {
+
+
 }
